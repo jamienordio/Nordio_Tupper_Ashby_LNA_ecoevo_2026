@@ -1,6 +1,6 @@
 # Demographic Stochasticity and Evolutionary Predictions
 
-These notebooks accompany *A linear noise approximation for stochastic shifts in eco-evolutionary dynamics*. They examine how demographic stochasticity shifts the evolutionarily singular strategy in a consumer-resource model.
+These notebooks accompany *A linear noise approximation for stochastic shifts in eco-evolutionary dynamics* by Jamie Nordio, Dr Paul Tupper, and Dr. Ben Ashby. They examine how demographic stochasticity shifts the evolutionarily singular strategy in a consumer-resource model.
 
 ## Running the notebooks
 
