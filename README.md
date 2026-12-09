@@ -1,6 +1,6 @@
-# Stochastic adaptive dynamics
+# Demographic Stochasticity and Evolutionary Predictions
 
-These notebooks accompany *How demographic stochasticity changes evolutionary predictions*. They examine how demographic fluctuations shift the evolutionarily singular consumption rate in a consumer–resource model.
+These notebooks accompany *A linear noise approximation for stochastic shifts in eco-evolutionary dynamics*. They examine how demographic stochasticity shifts the evolutionarily singular strategy in a consumer-resource model.
 
 ## Running the notebooks
 
